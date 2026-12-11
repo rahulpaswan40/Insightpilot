@@ -227,10 +227,18 @@ Focus Areas:
 
 InsightPilot — Turning Business Data into Meaningful Insights.
 
+<<<<<<< HEAD
 Built with Python, Streamlit, Pandas, Plotly, and LangGraph.
+=======
+Built with Python, Streamlit, Pandas, Plotly, and LangGraph
+
+## Live Demo
+
+[Open InsightPilot Dashboard](https://insightpilot-dashboard-rahul.streamlit.app)
 
 ## Project Screenshots
 
 ### Dashboard Overview
 
 ![InsightPilot Dashboard](screenshots/overview.png)
+
