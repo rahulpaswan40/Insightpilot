@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+plotly
+langgraph
+langchain
+langchain-openai
+python-dotenv
+sqlalchemy
+pytest
